@@ -1,6 +1,4 @@
-## Welcome to the SMEX wiki!
-
-**Contents**
+### **Contents**
 
 [About](https://github.com/cjhetzle/SubscriptionManagementExtensions/wiki/About)
 
