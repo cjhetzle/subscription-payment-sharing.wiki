@@ -1,4 +1,4 @@
-# Welcome to the SMEX wiki!
+## Welcome to the SMEX wiki!
 
 **Contents**
 
